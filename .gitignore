@@ -1,0 +1,34 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Node
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Cache
+.cache/
+.parcel-cache/
+
+# Environment
+.env
+
+# Misc
+*.log
+*.local
+
+# Images (if you generate source/large files locally)
+*.psd
+*.ai
